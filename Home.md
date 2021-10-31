@@ -1,7 +1,7 @@
 **Juan Felipe Latorre Gil**
 
-#Arquitectura de solución analítica
-#Enterprise BI in Azure with Azure Synapse Analytics
+# Arquitectura de solución analítica
+# Enterprise BI in Azure with Azure Synapse Analytics
 
 ## 1. Descripción de las características generales de la arquitectura.
 
